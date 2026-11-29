@@ -1,0 +1,4 @@
+# Keep shell scripts LF so they run inside Linux containers even when cloned on Windows
+*.sh text eol=lf
+*.cfg text eol=lf
+*.sql text eol=lf
